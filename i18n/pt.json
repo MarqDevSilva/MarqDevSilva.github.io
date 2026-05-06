@@ -1,0 +1,102 @@
+{
+  "brand": "Portfólio",
+  "home": {
+    "title": "Portfólio",
+    "tagline": "Projetos desenvolvidos e em produção."
+  },
+  "actions": {
+    "view_project": "Ver projeto →",
+    "visit_site": "Visitar site"
+  },
+  "badges": {
+    "live": "Em produção"
+  },
+  "sections": {
+    "auth": {
+      "eyebrow": "Acesso",
+      "description": "Telas de entrada da plataforma — login e cadastro de usuários."
+    },
+    "mobile": {
+      "eyebrow": "App Mobile",
+      "description": "Aplicativo nativo para os usuários finais, com as principais funcionalidades em campo."
+    },
+    "portal_vet": {
+      "eyebrow": "Veterinários",
+      "description": "Portal dedicado aos veterinários, com agenda, biblioteca de raças e biblioteca jurídica."
+    },
+    "portal_consulta": {
+      "eyebrow": "Consultas",
+      "description": "Portal de consultas para usuários acessarem o conteúdo jurídico e jurisprudências."
+    },
+    "portal_admin": {
+      "eyebrow": "Administração",
+      "description": "Portal administrativo para gerenciamento da plataforma, usuários e conteúdo."
+    }
+  },
+  "breadcrumb": {
+    "home": "Início"
+  },
+  "tabs": {
+    "auth": "Autenticação",
+    "mobile": "Mobile",
+    "portal_vet": "Portal Veterinário",
+    "portal_consulta": "Portal de Consulta",
+    "portal_admin": "Portal Administrador"
+  },
+  "projects": {
+    "justpet": {
+      "name": "Just Pet",
+      "short": "Plataforma para o universo pet com app mobile, portal para veterinários e portal administrativo.",
+      "description": "Plataforma para o universo pet com aplicativo mobile, portal para veterinários e portal administrativo. Atualmente em produção."
+    },
+    "medjus": {
+      "name": "Medjus",
+      "short": "Plataforma jurídica com app mobile, portal de consultas e administrativo.",
+      "description": "Plataforma jurídica com aplicativo mobile, portal de consultas e portal administrativo, incluindo gestão de assinaturas, contratos e jurisprudências. Atualmente em produção."
+    }
+  },
+  "cta": {
+    "eyebrow": "Vamos construir juntos",
+    "title": "Sistemas sob medida para o seu negócio",
+    "description": "Desenvolvemos sistemas web, aplicativos mobile e prestamos manutenção em sistemas existentes. Cada solução é desenhada para as necessidades reais do cliente.",
+    "services": {
+      "web": {
+        "title": "Sistemas Web",
+        "description": "Plataformas e portais sob medida."
+      },
+      "mobile": {
+        "title": "Apps Mobile",
+        "description": "Aplicativos nativos para Android e iOS."
+      },
+      "ai_chat": {
+        "title": "Chat com IA",
+        "description": "Atendimento e automações inteligentes."
+      },
+      "crm": {
+        "title": "CRM",
+        "description": "Gestão de clientes e relacionamento."
+      },
+      "catalog": {
+        "title": "Catálogos",
+        "description": "Vitrines online com gestão completa."
+      },
+      "blog": {
+        "title": "Blogs e Sites",
+        "description": "Sites institucionais e blogs editoriais."
+      },
+      "maintenance": {
+        "title": "Manutenção e Evolução",
+        "description": "Suporte e novas funcionalidades em sistemas existentes."
+      },
+      "integrations": {
+        "title": "Integrações",
+        "description": "APIs, gateways de pagamento e serviços externos."
+      }
+    },
+    "more": "Trabalhamos com tudo isso e muito mais."
+  },
+  "footer": {
+    "contact": "Contato",
+    "copy": "© 2026 ComCode"
+  }
+}

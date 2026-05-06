@@ -1,0 +1,102 @@
+{
+  "brand": "Portfolio",
+  "home": {
+    "title": "Portfolio",
+    "tagline": "Projects built and live in production."
+  },
+  "actions": {
+    "view_project": "View project →",
+    "visit_site": "Visit site"
+  },
+  "badges": {
+    "live": "Live in production"
+  },
+  "sections": {
+    "auth": {
+      "eyebrow": "Access",
+      "description": "Entry screens of the platform — user sign-in and sign-up."
+    },
+    "mobile": {
+      "eyebrow": "Mobile App",
+      "description": "Native app for end users, with the main features available on the go."
+    },
+    "portal_vet": {
+      "eyebrow": "Veterinarians",
+      "description": "Portal dedicated to vets, including schedule, breed library, and legal library."
+    },
+    "portal_consulta": {
+      "eyebrow": "Consultations",
+      "description": "Consultation portal where users can access legal content and jurisprudence."
+    },
+    "portal_admin": {
+      "eyebrow": "Administration",
+      "description": "Admin portal for managing the platform, users, and content."
+    }
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "tabs": {
+    "auth": "Authentication",
+    "mobile": "Mobile",
+    "portal_vet": "Veterinary Portal",
+    "portal_consulta": "Consultation Portal",
+    "portal_admin": "Admin Portal"
+  },
+  "projects": {
+    "justpet": {
+      "name": "Just Pet",
+      "short": "Pet-focused platform with a mobile app, veterinary portal, and admin dashboard.",
+      "description": "Pet-focused platform with a mobile app, veterinary portal, and admin dashboard. Currently live in production."
+    },
+    "medjus": {
+      "name": "Medjus",
+      "short": "Legal platform with a mobile app, consultation portal, and admin dashboard.",
+      "description": "Legal platform with a mobile app, consultation portal, and admin dashboard, including subscription, contract, and jurisprudence management. Currently live in production."
+    }
+  },
+  "cta": {
+    "eyebrow": "Let's build together",
+    "title": "Custom-built systems for your business",
+    "description": "We develop web systems, mobile apps, and provide maintenance for existing systems. Every solution is designed around the client's real needs.",
+    "services": {
+      "web": {
+        "title": "Web Systems",
+        "description": "Custom-built platforms and portals."
+      },
+      "mobile": {
+        "title": "Mobile Apps",
+        "description": "Native apps for Android and iOS."
+      },
+      "ai_chat": {
+        "title": "AI Chat",
+        "description": "Smart customer support and automations."
+      },
+      "crm": {
+        "title": "CRM",
+        "description": "Customer relationship management."
+      },
+      "catalog": {
+        "title": "Catalogs",
+        "description": "Online showrooms with full management."
+      },
+      "blog": {
+        "title": "Blogs & Sites",
+        "description": "Institutional sites and editorial blogs."
+      },
+      "maintenance": {
+        "title": "Maintenance",
+        "description": "Support and new features for existing systems."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "description": "APIs, payment gateways, and third-party services."
+      }
+    },
+    "more": "We work with all this and much more."
+  },
+  "footer": {
+    "contact": "Contact",
+    "copy": "© 2026 ComCode"
+  }
+}
